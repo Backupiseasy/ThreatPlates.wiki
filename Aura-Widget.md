@@ -1,4 +1,3 @@
-# Aura Widget
 To understand how filtering in the Auras widget works, it's important to understand that there are three factors that determine wether an aura is shown or not. It is the same for buffs, debuffs, and crowd-control auras.
 
 Aura Types: These are slightly different for buffs, debuffs, and crowd-control auras as well as for friendly and enemy units.
