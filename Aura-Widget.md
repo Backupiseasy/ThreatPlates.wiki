@@ -27,7 +27,7 @@ Auras can be prefixed by a keyword which will change how the filter mode interpr
 
 | Filter Mode | Keyword | Effect
 | ----------- | ------- | ------- 
-|All        | All  | Filter list is ignored with this filter mode.
+|None       | All  | Filter list is ignored with this filter mode.
 |           | My   | Filter list is ignored with this filter mode.
 |           | Not  | Filter list is ignored with this filter mode.
 |Block      | All  | Same effect as using no keyword. Aura is always blocked.
