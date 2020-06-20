@@ -14,9 +14,9 @@ All On NPCs: Show all auras on NPCs.
 
 ### Filter Modes
 There are three different filter modes:
-* **All:** All auras that pass the previous filters will be shown. The filter list is ignored with this setting.
-* **Black-List**: All auras that pass the previous filters will be shown unless they are added to the filter list (which will block them). There are exceptions to that when you use special keywords in the filter list (see below).
-* **White-List**: All auras that pass the previous filters will be blocked here unless they are added to the filter list (which will allow them to pass). There are exceptions to that when you use special keywords in the filter list (see below).
+* **None:** No auras will be filtered. All auras that pass the previous filters will be shown. The filter list is ignored with this setting.
+* **Block**: All auras that pass the previous filters will be shown unless they are added to the filter list (which will block them). There are exceptions to that when you use special keywords in the filter list (see below).
+* **Allow**: All auras that pass the previous filters will be blocked here unless they are added to the filter list (which will allow them to pass). There are exceptions to that when you use special keywords in the filter list (see below).
 
 ### Filter List
 Every line represents a aura that should be filtered.
