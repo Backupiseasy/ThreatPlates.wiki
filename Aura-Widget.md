@@ -30,10 +30,10 @@ Auras can be prefixed by a keyword which will change how the filter mode interpr
 |All        | All  | Filter list is ignored with this filter mode.
 |           | My   | Filter list is ignored with this filter mode.
 |           | Not  | Filter list is ignored with this filter mode.
-|Black-List | All  | Same effect as using no keyword. Aura is always blocked.
+|Block      | All  | Same effect as using no keyword. Aura is always blocked.
 |           | My   | Only blocks your auras, but not the same auras of other players.
 |           | Not  | Always shows this aura, even if previous filters blocked it.
-|White-List | All  | Same effect as using no keyword. Aura is shown or hidden depending on previous filters.
+|Allow      | All  | Same effect as using no keyword. Aura is shown or hidden depending on previous filters.
 |           | My   | Only shows the aura if casted by the player (and previous filters are passed).
 |           | Not  | Never show this aura.
 
@@ -46,5 +46,5 @@ Auras can be prefixed by a keyword which will change how the filter mode interpr
 Another example: Here's a solution to show all dispellable buffs as well as the buff "Symbiote of G'huun" (Infested afflix) which is not dispellable (and, therefore, not shown initially):
 * Enable buffs on enemy units
 * Enable only "Dispellable". "Symbiote of G'huun" now will not be shown at it is not dispellable.
-* Set filter mode to Blacklist.
-* Add "Not Symbiote of G'huun" to the filter list. With the Not keyword, the aura "Symbiote of G'huun" will not be blocked by the Blacklist filter, but instead will pass it and will be shown because of that.
+* Set filter mode to Block.
+* Add "Not Symbiote of G'huun" to the filter list. With the Not keyword, the aura "Symbiote of G'huun" will not be blocked by the Block filter, but instead will pass it and will be shown because of that.
