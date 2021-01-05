@@ -1,8 +1,8 @@
 > ***Scripting is still under heavy development and therefore the API for it is not stable and will be changed
-> frequently. Any scripts you write, must be updated regularly to stay functional.
+> frequently. Any scripts you write, must be updated regularly to stay functional.***
 > 
-> Also, be aware that this will change your Threat Plates settings in a way that you cannot go back to the release version. So, 
-> be sure to make a backup of your settings. ***
+> ***Also, be aware that this will change your Threat Plates settings in a way that you cannot go back to the release version. So, 
+> be sure to make a backup of your settings.***
 
 > ***Version 1: Working, but restricted in functionality as no changes to core code of Threat Plates were yet made.***
 
