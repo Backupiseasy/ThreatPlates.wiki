@@ -92,7 +92,7 @@ Only enable this script for class Warrior.
         local pct = health  / healthmax
     
         if pct < 0.20 then
-          local color = Style.color
+          local color = Environment.Style.color
           healthbar:SetStatusBarColor(color.r, color.g, color.b)
         end
       end)
