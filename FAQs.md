@@ -29,10 +29,10 @@ change them to their default values (1), the nameplates will stop moving when yo
   Since Version 8.6.0, TPTP is a standalone addon that no longer requires TidyPlates. Please enable only one of these two
 nameplate addons, otherwise two overlapping nameplates will be shown for units.
 
-Tidy Plates is no longer actively developed and more and more bugs stay unfixed. Some I could work around, but it got
+  Tidy Plates is no longer actively developed and more and more bugs stay unfixed. Some I could work around, but it got
 more difficult every time. So I decided to make TPTP a standalone addon by integrating all necessary Tidy Plate code.
 
-When you start 8.6.0 the first time you should get a popup dialog that tells you what I wrote above.
+  When you start 8.6.0 the first time you should get a popup dialog that tells you what I wrote above.
 
 * ### I want my (target) nameplate to stick at the top (or bottom) of the screen and not to disapear outside of the screen, especially for huge bosses.
 
