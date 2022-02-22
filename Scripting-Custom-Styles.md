@@ -16,9 +16,11 @@ implement custom scaling is not that easy or may even be impossible right now.
 thanks to WeakAuras and Plater for this information), but there might be holes. So, be especially careful when you import
 scripted custom styles from other users.
 
-### Download
+### Enable Scripting
 
-[Threat Plates v. 10.2.0-Beta1](https://drive.google.com/file/d/1ssqbgtCmwB4CYf8cz1vMQpxs0FUfi4TH/view?usp=sharing)
+Enabl (or disable) it with the following chat command:
+
+`/tptp toggle-scripting`
 
 ### Script Types
 
