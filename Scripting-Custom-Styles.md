@@ -57,17 +57,17 @@ available:
   transfer information between OnEnable and OnUnitAdded, see examples below).
   - Style: a table containing all settings for the custom style. 
   - Profile: a table with the settings of the current profile.
-- API
+- ThreatPlates.API
   - Data
     - CrowdControlAuras: a table
     - StealthDetectionAuras: a table
     - StealthDetectionUnits: a table
-  - Logging
+  - ThreatPlates.Logging
     - Info(...)
     - Warning(...)
     - Error(...)
     - Debug(...)
-  - Widgets
+  - ThreatPlates.Widgets
     - CreateStatusBar
 - PlatesByUnit: Hashtable with all nameplates accessible by unitid.
 - PlatesByGUID: Hashtable with all nameplates accessible by GUID.
