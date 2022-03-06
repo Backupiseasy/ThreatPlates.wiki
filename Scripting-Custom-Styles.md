@@ -52,10 +52,23 @@ available:
 
 ### Global Variables
 
-- Environment: A table that currently contains the style (custom nameplate) that defined the script. You can also use
+- ThreatPlates.Environment: A table that currently contains the style (custom nameplate) that defined the script. You can also use
   this table to store variables that should be accessed across the different script functions for a style (e.g. to
   transfer information between OnEnable and OnUnitAdded, see examples below).
-  - Style: A table containing all settings for the custom style. 
+  - Style: a table containing all settings for the custom style. 
+  - Profile: a table with the settings of the current profile.
+- API
+  - Data
+    - CrowdControlAuras: a table
+    - StealthDetectionAuras: a table
+    - StealthDetectionUnits: a table
+  - Logging
+    - Info(...)
+    - Warning(...)
+    - Error(...)
+    - Debug(...)
+  - Widgets
+    - CreateStatusBar
 - PlatesByUnit: Hashtable with all nameplates accessible by unitid.
 - PlatesByGUID: Hashtable with all nameplates accessible by GUID.
 
