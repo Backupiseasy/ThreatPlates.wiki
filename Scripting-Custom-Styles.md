@@ -108,7 +108,7 @@ Only enable this script for class Warrior.
         local pct = health  / healthmax
     
         if pct < 0.20 then
-          local color = Environment.Style.color
+          local color = ThreatPlates.Environment.Style.color
           healthbar:SetStatusBarColor(color.r, color.g, color.b)
         end
       end)
@@ -118,7 +118,7 @@ If you change this code, you need to reload the UI to take effect as the hooked 
 
 **Import String**
 
-> 9vv3UPTsq43fUcKoXhGKCYjvNEHdLK6OespS0u1BmEXEaVQBwJ2Dn)CJF27mJnGjvTcjy2z(MF3D(iEq8SyXRG1PkmXIb9dgg0)I7aVCqSyuPZx8MWVxdoe2eg7yJCHgiPVAu(PGm1tUINNm(RZMg(u8DXI7NgnEYNE67K8NFrml6PXOOpw8sP)LLrgNxAsXGIMNaBaB8IyrK5m9hoe9j3P0MXarncmyy4C5fBJsX0JoisTQ1Eg89LM6QsmYcspelMTFn(TaJyM0MHHBdyq)rafzCZ8eSsMUN0WMOW4pfioQrUdfHyzJ(U9QESkPk5IlQsMc(sRPkzPu7GQKcBvIrP)RQeFrvsMYrUIhYXVCCPIMGGvb4pBZb0rLhTKxuQZQswqrWO3xLqZ3n8juUkjfSEPcLt1sNRo76IuPUkzTwUhSZRnK8rmyGgs9DhIzGURgrg62PgwNEnLUTPSFN3O7D(w40PrVmTt1JGj70S8yZVvLTc8ZxALVb9oRuYbP2NVqA56OnUp8a4)I0IJ4U9c2OCLsDWj0CmYlk(HdslTaLPUhTITrhb4d16rf6cRRdQ49xeTQHsSLvzCbCmeNLDcqqdQ37CThSZZFiGMEFM10TgFV673()g)EtU7xD9z5UZ9EWV496uFR6Lm83Td5JNCqTSb9)HvrWW(8dlZj7TcAknS4Wo2SrzlmVHTFaVvhuB7mVonRWznUW4lD3jT8eVldpGUiQLwDuArR5p(yP(ak0R(TJVEDT0bCGO1vfT2kIM868NvU05)Fj4OlYNL2FeSqVgPxCqyjY)i9Q0d74OUz50ZWh0fBjUabsaGJ3mTYaVQaw3mRA1kKtbxzhjDEE11SUKx3dDHwRCpVD7pslWRJive((8pHoS0k)t2BIZVhHVvhupiWYvQxNljYvX4LlX9vMRH7pQbyum37K(b3ED8KHheUKeUepEfzLiRO9lSlkmhj8(IAhOpqKFiJCDi1ygOHnsNHd2cKe2QYGqUyw0mleJ3H7H0opEZXVyAJvGpVacBAtrkwWTXkSWIf247V66Hdg(p9)3(dV8MBV52HXlV46lzAB2tclrGtPczF8a)xe0N4Fc
+> 9vvBZPnmm4)l8j4U1mk0UUUB7UXy020JcDyA3TVeIjXH4vx7C2oq5l53(Ku412R74oq2s6rpsYseDA00i2JcRtA0rSVxyn)vK4pzz9nFpI1V05npZ8Rvchy7iYHbA(CLaLEql9te8ep6pCE0GhMoP3WOFeXUAs4Gr)C4Fq5BgZMgoCai6JyJl9JZc1opxNaGcQhjGagnpIfQp6(Thc)PBFytjdHByayaCUCZQWei8GdSeRSWtgFvPUMvS(wb3lIytxxaFZaet52uaULcn4pyGjLsMHIf8K14nKkeg)EGiudDBjblBZ9nBvDBvCv8jNufpr4lT6Q4mUYjQIn2QyTu9HQyVPkov6qxHd5WxoIQGkrWIa4Nv5cWrPh0KBkvPvXZre0Q1vXy9DjDcKRItewpxcYjkUZvhDLjHRQIlu81c7SAfXFdatOGgAZoqeWEvFurZg1M1O1gQB3q7x5n4EJF3BYKWXtAuDRqNUVwUl5xjtxi8ZYS8NfToIk5cUYNpNBjECODF5AH)EUfkXnBfSu6k5QG9wtyKBmp5ejLwbgPM70cPrdMW3tP6BugRRbCXRBehWHsiLLPeb2bXrrhniyJvV25ApiNNDDaw9UHUPzT9TQ7VTFh)EM)YBD9o(lh79PVX7Ie)b8fv8XdH829oiZ2y9xbwe0Pn9WsVx)bGMGflc2P5yh8Ef0fDbd0lLwJ(zOweqJ4b1gEee7lCqHhME8LUFWTu5VjzEa2vQLwStA(bnd4Lt9bqOv9djF9SBPtqaHZUsCgMfo6Xz3jDjZ(vPWHD1742NcMRkGDnorVsyze3lt2oWd3vNrxRmRWfdmyBauRtvsT4rPGUBQvUybSGbMF7ZDEAowxusZ(9C9Sw(AAu3VBhbnBc7LGhR)pR7vA5VREIkJH537aQa0WVd33hr)bzuDHbOpxvKZXnVSbzzWWmTiIYxmHiROfZJAhC55rJ6SvOlk0foEgQf3KHdFqwz072gEV8fHA7w(TrK4bxbral(WUoOqBGn0wzQOhrM5BQnSbVadP4cbOtsVGo0wg82dZCwYgsYMtPXcGyrmB0vNDENt78P2FUDNUxC5fx2jk7KZ7s70jprBXT7yOkWxS0)FGFI(3
 
 ### Example 2: Silence Effect - Show the duration for which a player is unable to cast a spell after a successful interrupt.
 
