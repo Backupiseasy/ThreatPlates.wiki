@@ -10,6 +10,18 @@ from [https://eu.battle.net/forums/en/wow/topic/17612801204#post-8](https://eu.b
 
 # WoW Retail
 
+* ### Aura icons look not like they used to, e.g., the crowd-control icon is shown right to the healthbar, no longer above buff/debuff auras.
+
+  Since release 10.3.0, the aura areas for buffs, debuffs, and CC can be configured separately from each other. I also changed the default for the CC area to be shown to the right of the healthbar, no longer above the buff/debuff area. I tried to migrate existing settings as good as possible, but it's not perfect.
+ 
+  There is now a configuration mode available (see Widgets - Auras - Appearance, at the bottom) which shows some example auras while you configure it. That makes configuring the Auras widget a lot easier.
+
+  To make the CC auras look like before 10.3.0, you have to do the following:
+  * Anchor the CC area on top of buffs and debuffs: in Auras - Crowd-Control - Layout, 
+    * set "Anchor To" to Buffs
+    * set the alignment (for healthbar view and/or headline view) to Top
+  * You also have to change the font size to a smaller value in Crowd Control - Icon Mode.
+
 * ### How do I hide nameplates of units that are behind walls or on another level of a building (e.g., in Tol Dagor)?
 
   There is an option under General - Transparency to adjust the transparency of the nameplates of occluded units (e.g.,
