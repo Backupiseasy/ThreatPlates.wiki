@@ -102,15 +102,15 @@ Only enable this script for class Warrior.
     function(widget_frame)
       local healthbar = widget_frame:GetParent().visual.healthbar
       hooksecurefunc(healthbar, "SetAllColors", function()
-        local unitid = healthbar:GetParent().unit.unitid
-        local health = _G.UnitHealth(unitid) or 0
-        local healthmax = _G.UnitHealthMax(unitid) or 1
-        local pct = health  / healthmax
-    
-        if pct < 0.20 then
-          local color = ThreatPlates.Environment.Style.color
-          healthbar:SetStatusBarColor(color.r, color.g, color.b)
-        end
+          local unitid = healthbar:GetParent().unit.unitid
+          local health = _G.UnitHealth(unitid) or 0
+          local healthmax = _G.UnitHealthMax(unitid) or 1
+          local pct = health  / healthmax
+          
+          if pct < 0.20 then
+            local color = ThreatPlates.Environment.Style.color
+            healthbar:SetStatusBarColor(color.r, color.g, color.b)
+          end
       end)
     end
 
