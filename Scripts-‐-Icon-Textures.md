@@ -36,8 +36,8 @@ Sets a icon texture for a icon used by Threat Plates
   | -- | -- | -- |
   string | file path to a texture | "Interface\\ICONS\\ability_druid_catform"
   number | file ID of a texture | 8921
-  table | table with file path or file ID and tex coords for transforming the image (left, right, top, bottom)  | { "Interface\\TargetingFrame\\UI-RaidTargetingIcons", 0, 0.25, 0, 0.25 }
-  function | function returning the file path or file ID to a texture | ``
+  table | table with file path or file ID and tex coords for transforming the image (left, right, top, bottom) using [SetTexCoord](https://warcraft.wiki.gg/wiki/API_TextureBase_SetTexCoord)  | { "Interface\\TargetingFrame\\UI-RaidTargetingIcons", 0, 0.25, 0, 0.25 }
+  function | function returning the file path or file ID to a texture and optional tex coords for transforming the image | ``
   
 ## Details 
 
