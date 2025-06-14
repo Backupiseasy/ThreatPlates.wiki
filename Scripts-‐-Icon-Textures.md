@@ -36,7 +36,7 @@ Sets a icon texture for a icon used by Threat Plates
   | -- | -- | -- |
   string | file path to a texture | "Interface\\ICONS\\ability_druid_catform"
   number | file ID of a texture | 8921
-  table | table with file path or file ID and tex coords for transforming the image (left, right, top, bottom) using [SetTexCoord](https://warcraft.wiki.gg/wiki/API_TextureBase_SetTexCoord)  | { "Interface\\TargetingFrame\\UI-RaidTargetingIcons", 0, 0.25, 0, 0.25 }
+  table | table with file path or file ID and tex coords for transforming the image (left, right, top, bottom) using [SetTexCoord](https://warcraft.wiki.gg/wiki/API_TextureBase_SetTexCoord)<br/><br/> Tex coords are not supported for "Social.*" icon textures currently.  | { "Interface\\TargetingFrame\\UI-RaidTargetingIcons", 0, 0.25, 0, 0.25 }
   function | function returning the file path or file ID to a texture and optional tex coords for transforming the image | ``
   
 ## Details 
@@ -46,13 +46,19 @@ Setting icon textures should normally be done in the function `OnEnable` of a sc
 ```lua
 function()
   local api = ThreatPlates.API.v1
+  
   api.SetTextureForIcon("Class.DRUID", "Interface\\ICONS\\ability_druid_catform")
-  api.SetTextureForIcon("Class.SHAMAN", 8921)
-  api.SetTextureForIcon("TargetMarker.SKULL", { "Interface\\TargetingFrame\\UI-RaidTargetingIcons", 0, 0.25, 0, 0.25 })
-  api.SetTextureForIcon("TargetMarker.CIRCLE", { "interface/levelup/bossbanner", 0.86, 0.95, 0.22, 0.31 })
-  api.SetTextureForIcon("UnitClassification.Boss", { "interface/minimap/objecticonsatlas", 0.2548828125, 0.3798828125, 0.0009765625, 0.1259765625 } )
-  -- ThreatPlates.v1.Icons.Totems[192077] = "136012"
-  -- ThreatPlates.v1.Icons.Totems[2484] = "136012"
+  api.SetTextureForIcon("Quest.Highlight", "Interface\\ICONS\\Achievement_Quests_Completed_06")  
+  api.SetTextureForIcon("TargetMarker.SKULL", { 237272, .10, 1-.07, .12, 1-.12 })  
+  api.SetTextureForIcon("Class.HUNTER", function(unitid) 
+    local unit_reaction = UnitReaction("player", unitid) or 0
+    if unit_reaction > 4  then
+      return "Interface\\ICONS\\Ability_Hunter_MarkedForDeath", .10, 1-.07, .12, 1-.12
+    else
+      return  "Interface\\ICONS\\Ability_Hunter_OneWithNature"
+    end
+  end)
+  api.SetTextureForIcon("Totem.5394", 136115)
 end
 ```
 
