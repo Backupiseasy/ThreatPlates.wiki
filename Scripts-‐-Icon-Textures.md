@@ -30,7 +30,7 @@ Sets a icon texture for a icon used by Threat Plates
 
 - **icon_source**
 
-  string|number|table|function - The texture that should be used for the icon.
+  string|number|table|function - The texture that should be used for the icon. You can use a function as `icon_source`, which must then return texture information as a string, number or table. This function is executed in an environment similar to that of any script, providing access to most of the WoW API.
 
   Type | Description | Example
   | -- | -- | -- |
