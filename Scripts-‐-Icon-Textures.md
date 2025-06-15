@@ -71,7 +71,7 @@ Here's the import string for this custom style script:
 
 Here's an example what you can do with combo points:
 
-![image](https://github.com/user-attachments/assets/163118f8-ab37-4162-855c-84bb246811d1)
+![image](https://github.com/user-attachments/assets/659b6c3e-b72b-4a29-b128-332f2a15d7aa)
 
-![image](https://github.com/user-attachments/assets/39c2d3ed-e2dc-4328-8845-bd7dceb51f03)
+
 
