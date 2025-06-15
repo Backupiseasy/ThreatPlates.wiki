@@ -39,7 +39,14 @@ Sets a icon texture for a icon used by Threat Plates
   string | file path to a texture | "Interface\\ICONS\\ability_druid_catform"
   number | file ID of a texture | 8921
   table | a table with the following keys:<br/><br/> - Texture: file path or file ID to the texture<br/> - TexCoords: tex coords for transforming the texture using [SetTexCoord](https://warcraft.wiki.gg/wiki/API_TextureBase_SetTexCoord)<br/> - Color: color for coloring the texture including a alpha value<br/> - Desaturated: sets the texture to be desaturated.<br/><br/>For "Social.*" icons only textures are supported (and not, e.g., tex coords).  | { Texture = 237272, TexCoords = { .10, 1-.07, .12, 1-.12 }, Color = {1, 1, 1, 1}, Desaturated = false }  
-  function | function returning the file path or file ID to a texture and optional tex coords for transforming the image | ``
+  function | function returning the file path or file ID to a texture and optional tex coords for transforming the image | `function(unitid) 
+    local unit_reaction = UnitReaction("player", unitid) or 0
+    if unit_reaction > 4  then
+      return { Texture = "Interface\\ICONS\\Ability_Hunter_MarkedForDeath", TexCoords = { .10, 1-.07, .12, 1-.12 }}
+    else
+      return "Interface\\ICONS\\Ability_Hunter_OneWithNature"
+    end
+  end`
   
 ## Details 
 
