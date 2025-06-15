@@ -13,6 +13,8 @@ Sets a icon texture for a icon used by Threat Plates
   | -- | -- | -- |
   Arena |  orb used as background for arena numbers in Arena widget
   Class.<CLASS_NAME> | class icon used in ClassIcon widget | Class.DRUID
+  ComboPoint.<NO>.On | class icon used in ClassIcon widget | ComboPoint.1.On
+  ComboPoint.<NO>.Off | class icon used in ClassIcon widget | ComboPoint.1.Off
   HealerTracker | indicator for highlighting healers in HealerTracker widget |
   Quest.Highlight | quest marker used in Quest widget |
   Quest.KillObjective | indicator for kill objectives used in Quest widget |
@@ -36,7 +38,7 @@ Sets a icon texture for a icon used by Threat Plates
   | -- | -- | -- |
   string | file path to a texture | "Interface\\ICONS\\ability_druid_catform"
   number | file ID of a texture | 8921
-  table | table with file path or file ID and tex coords for transforming the image (left, right, top, bottom) using [SetTexCoord](https://warcraft.wiki.gg/wiki/API_TextureBase_SetTexCoord)<br/><br/> Tex coords are not supported for "Social.*" icon textures currently.  | { "Interface\\TargetingFrame\\UI-RaidTargetingIcons", 0, 0.25, 0, 0.25 }
+  table | a table with the following keys:<br/><br/> - Texture: file path or file ID to the texture<br/> - TexCoords: tex coords for transforming the texture using [SetTexCoord](https://warcraft.wiki.gg/wiki/API_TextureBase_SetTexCoord)<br/> - Color: color for coloring the texture including a alpha value<br/> - Desaturated: sets the texture to be desaturated.<br/><br/>For "Social.*" icons only textures are supported (and not, e.g., tex coords).  | { Texture = 237272, TexCoords = { .10, 1-.07, .12, 1-.12 }, Color = {1, 1, 1, 1}, Desaturated = false }  
   function | function returning the file path or file ID to a texture and optional tex coords for transforming the image | ``
   
 ## Details 
@@ -44,23 +46,23 @@ Sets a icon texture for a icon used by Threat Plates
 Setting icon textures should normally be done in the function `OnEnable` of a script. Here's an example of such a function that sets several icon textures.
 
 ```lua
-function()
   local api = ThreatPlates.API.v1
   
   api.SetTextureForIcon("Class.DRUID", "Interface\\ICONS\\ability_druid_catform")
   api.SetTextureForIcon("Quest.Highlight", "Interface\\ICONS\\Achievement_Quests_Completed_06")  
-  api.SetTextureForIcon("TargetMarker.SKULL", { 237272, .10, 1-.07, .12, 1-.12 })  
+  api.SetTextureForIcon("TargetMarker.SKULL", { Texture = 237272, TexCoords = { .10, 1-.07, .12, 1-.12 }})  
   api.SetTextureForIcon("Class.HUNTER", function(unitid) 
     local unit_reaction = UnitReaction("player", unitid) or 0
     if unit_reaction > 4  then
-      return "Interface\\ICONS\\Ability_Hunter_MarkedForDeath", .10, 1-.07, .12, 1-.12
+      return { Texture = "Interface\\ICONS\\Ability_Hunter_MarkedForDeath", TexCoords = { .10, 1-.07, .12, 1-.12 }}
     else
-      return  "Interface\\ICONS\\Ability_Hunter_OneWithNature"
+      return "Interface\\ICONS\\Ability_Hunter_OneWithNature"
     end
   end)
   api.SetTextureForIcon("Totem.5394", 136115)
-  api.SetTextureForIcon("Stealth", { "interface/questframe/worldquest", 0.193359375, 0.275390625, 0.87890625, 0.9609375 } )
+  api.SetTextureForIcon("Stealth", { Texture = "interface/questframe/worldquest", TexCoords = { 0.193359375, 0.275390625, 0.87890625, 0.9609375 }} )
 end
+
 ```
 
 Here's the import string for this custom style script:
