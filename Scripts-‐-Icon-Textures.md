@@ -59,9 +59,19 @@ function()
     end
   end)
   api.SetTextureForIcon("Totem.5394", 136115)
+  api.SetTextureForIcon("Stealth", { "interface/questframe/worldquest", 0.193359375, 0.275390625, 0.87890625, 0.9609375 } )
 end
 ```
 
 Here's the import string for this custom style script:
 
-> 
+> nsvyZjUrm0)l8PKz65ddHWXhANJcKIBjMuwt60zYy8ITa22fB3DxNCmDo)BVs7AN7sVgshpyK0k)0tsp7y)4Oy29GslkYJzFSuv8hqQ5Dp6I8Xy2KkTP4iZCscAm3q7dKwiluKHIcW2BVVLUBIz6dfpfKIW9Jo7q(rOuYnafOsdtSpmAlOKybH3V5wHoDZVwbAdw0B5Q)0BRSmMTwdJRWQZnI0weXyrhua38tYINI3gZyyjMd8mPihUxa2yrkX(9GLHt4Ad9FqEzfsUy2y9yLIFcJzi2gDQeqqsvIs0J465YECLI)QNBPYYC5PBrQG0W8mUVoIMVQJCdgK(Cz5bUDMoB3oCDqdEMTFPgQz2Jhh21B0G4WETg9jJ(O7vnRIBuu)Wclq(00P3j(eiBxRTv0YdUeRan8HmAqplNVvAhgRZfMvapLwoKF4S1rRgVGs6MvbZcNU43j75lzrblMHMiylRml3fKRn88uu4GhhcOOI6UG8xeV1jyQTnDLnZMigH54MDVWyGjc(KPsb3uOSccspz1MesfybuImGLYL08)5aJTZtmG2EcnyDlgBfVPk31ASL5nnDRQajwgxLHS6ri3U9MuKzNjlG980tue7rANaOfklUFbTDnHV4Y6FUoPorwG8OoHxkQt((6e32)o6veT347c8E03LN7oMM3305x0zIKR1EtxToyANVRoPtqUbu74PWdpemzzi7Hh4BfsH50MmvLiBtk3SRqDSZLNfv7lHEZf7piXFMxb5XPhe468i25UxB1BMuCSucgiBt3RXA8wSpIR2dgRAt5X(L1lwqL6VRt61FyVH9qBp)U4D)351DO1RNZZVxDYNFB8DtN5RdJMTIq(5vqfkMfzx2(4TxnRe60nQgTUD581I)l6GFh7eOiaFgNcvDs3xcMy33G0puNCfDK5aK)YKPlfGKp))Eu3SeNxrhTX9(j2MtrjZHoNDo9IYasn86f()tPxMd)MWCiKtd6o)l0ZZCbqJZlWIkmWrVb9hDfrE)(x77p48pbZaCPRxr9rhrlpF)FrkVD0N4E)tfkzM1NsRRN)O(9hmQ)WbwVEdX6196EoVpm8dFXz01DP0qnvDcsdK(nFw2Df)pp
+
+## Examples
+
+Here's an example what you can do with combo points:
+
+![image](https://github.com/user-attachments/assets/163118f8-ab37-4162-855c-84bb246811d1)
+
+![image](https://github.com/user-attachments/assets/39c2d3ed-e2dc-4328-8845-bd7dceb51f03)
+
