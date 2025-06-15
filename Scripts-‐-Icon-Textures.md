@@ -46,6 +46,7 @@ Sets a icon texture for a icon used by Threat Plates
 Setting icon textures should normally be done in the function `OnEnable` of a script. Here's an example of such a function that sets several icon textures.
 
 ```lua
+function()
   local api = ThreatPlates.API.v1
   
   api.SetTextureForIcon("Class.DRUID", "Interface\\ICONS\\ability_druid_catform")
@@ -62,7 +63,6 @@ Setting icon textures should normally be done in the function `OnEnable` of a sc
   api.SetTextureForIcon("Totem.5394", 136115)
   api.SetTextureForIcon("Stealth", { Texture = "interface/questframe/worldquest", TexCoords = { 0.193359375, 0.275390625, 0.87890625, 0.9609375 }} )
 end
-
 ```
 
 Here's the import string for this custom style script:
