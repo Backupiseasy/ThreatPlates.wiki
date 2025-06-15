@@ -38,15 +38,8 @@ Sets a icon texture for a icon used by Threat Plates
   | -- | -- | -- |
   string | file path to a texture | "Interface\\ICONS\\ability_druid_catform"
   number | file ID of a texture | 8921
-  table | a table with the following keys:<br/><br/> - Texture: file path or file ID to the texture<br/> - TexCoords: tex coords for transforming the texture using [SetTexCoord](https://warcraft.wiki.gg/wiki/API_TextureBase_SetTexCoord)<br/> - Color: color for coloring the texture including a alpha value<br/> - Desaturated: sets the texture to be desaturated.<br/><br/>For "Social.*" icons only textures are supported (and not, e.g., tex coords).  | { Texture = 237272, TexCoords = { .10, 1-.07, .12, 1-.12 }, Color = {1, 1, 1, 1}, Desaturated = false }  
-  function | function returning the file path or file ID to a texture and optional tex coords for transforming the image | `function(unitid) 
-    local unit_reaction = UnitReaction("player", unitid) or 0
-    if unit_reaction > 4  then
-      return { Texture = "Interface\\ICONS\\Ability_Hunter_MarkedForDeath", TexCoords = { .10, 1-.07, .12, 1-.12 }}
-    else
-      return "Interface\\ICONS\\Ability_Hunter_OneWithNature"
-    end
-  end`
+  table | a table with the following keys:<br/><br/> - Texture: file path or file ID to the texture<br/> - TexCoords?: tex coords for transforming the texture using [SetTexCoord](https://warcraft.wiki.gg/wiki/API_TextureBase_SetTexCoord)<br/> - Color?: array with RGB and alpha values for coloring the texture<br/> - Desaturated?: "true" to make the texturegrayscale, "false" for the original colors. | { Texture = 237272, TexCoords = { .10, 1-.07, .12, 1-.12 }, Color = {1, 1, 1, 1}, Desaturated = false }  
+  function | function returning an icon source as string, number, or table | `function(...) return 136115 end`
   
 ## Details 
 
@@ -81,6 +74,38 @@ Here's the import string for this custom style script:
 Here's an example what you can do with combo points:
 
 ![image](https://github.com/user-attachments/assets/659b6c3e-b72b-4a29-b128-332f2a15d7aa)
+
+```lua
+function()
+  local api = ThreatPlates.API.v1
+  
+  local texture_on = { 
+    Texture = "interface/minimap/objecticonsatlas", 
+    TexCoords = { 0.0693359375,  0.1318359375, 0.5791015625, 0.6416015625 },
+  }
+  
+  api.SetTextureForIcon("ComboPoint.1.On", texture_on)
+  api.SetTextureForIcon("ComboPoint.2.On", texture_on)
+  api.SetTextureForIcon("ComboPoint.3.On", texture_on)
+  api.SetTextureForIcon("ComboPoint.4.On", texture_on)
+  api.SetTextureForIcon("ComboPoint.5.On", texture_on)
+  api.SetTextureForIcon("ComboPoint.6.On", texture_on)
+  api.SetTextureForIcon("ComboPoint.7.On", texture_on)
+  
+  local texture_off = { 
+    Texture = "interface/minimap/objecticonsatlas", 
+    TexCoords = { 0.0693359375,  0.1318359375, 0.5791015625, 0.6416015625 },
+  }
+  
+  api.SetTextureForIcon("ComboPoint.1.Off", texture_off)
+  api.SetTextureForIcon("ComboPoint.2.Off", texture_off)
+  api.SetTextureForIcon("ComboPoint.3.Off", texture_off)
+  api.SetTextureForIcon("ComboPoint.4.Off", texture_off)
+  api.SetTextureForIcon("ComboPoint.5.Off", texture_off)
+  api.SetTextureForIcon("ComboPoint.6.Off", texture_off)
+  api.SetTextureForIcon("ComboPoint.7.Off", texture_off)
+end
+```
 
 
 
