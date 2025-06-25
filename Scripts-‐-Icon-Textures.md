@@ -25,6 +25,8 @@ Sets a icon texture for a icon used by Threat Plates
   Social.BattleNetFriend | indicator  for Battle.net friends in Social widget |
   Social.GuildMember | indicator for guild members in Social widget |
   Stealth |  indicator for mobs that can detect stealth in Stealth widget |
+  TargetHighlight.(Center\|Left\|Right) | indicator for target unit - style Down Arrow supports Center, styles Arrow, Less-Than Arrow, Arrow (Legacy), Bubble, and Crescentsupport Left and Right. Border highlight styles are not supported.
+  FocusHighlight.(Center\|Left\|Right) | indicator for focus unit - style Down Arrow supports Center, styles Arrow, Less-Than Arrow, Arrow (Legacy), Bubble, and Crescentsupport Left and Right. Border highlight styles are not supported.
   TargetMarker.<NAME> | icons for target marker like STAR, CIRCLE, DIAMOND,TRIANGLE, MOON, SQUARE, CROSS, SKULL and mentor icons like GREEN_FLAG, MURLOC | TargetMarker.SKULL
   Totem.<SPELL_ID> | icons for Shaman totems | Totem.5394
   UnitClassification.Rare |  indicator for highlighting rare, elite, and rareelite mobs |
@@ -38,8 +40,8 @@ Sets a icon texture for a icon used by Threat Plates
   | -- | -- | -- |
   string | file path to a texture | "Interface\\ICONS\\ability_druid_catform"
   number | file ID of a texture | 8921
-  table | a table with the following keys:<br/><br/> - Texture: file path or file ID to the texture<br/> - TexCoords?: tex coords for transforming the texture using [SetTexCoord](https://warcraft.wiki.gg/wiki/API_TextureBase_SetTexCoord)<br/> - Color?: array with RGB and alpha values for coloring the texture<br/> - Desaturated?: "true" to make the texturegrayscale, "false" for the original colors. | { Texture = 237272, TexCoords = { .10, 1-.07, .12, 1-.12 }, Color = {1, 1, 1, 1}, Desaturated = false }  
-  function | function returning an icon source as string, number, or table | `function(...) return 136115 end`
+  table | a table with the following keys:<br/><br/> - Texture: file path or file ID to the texture<br/> - TexCoords?: an array with tex coords (left, right, top, bottom) for transforming the texture using [SetTexCoord](https://warcraft.wiki.gg/wiki/API_TextureBase_SetTexCoord)<br/> - Color?: a hash table with RGB and alpha values for coloring the texture (keys: r, g, b, a)<br/> - Alpha?: alpha (opacity) of the texture<br/> - Desaturated?: "true" to make the texture grayscale, "false" for the original colors. | { Texture = 237272, TexCoords = { .10, 1-.07, .12, 1-.12 }, Color = { r = 1, g = 1, b = 1, a = 1}, Alpha = 0.9, Desaturated = false }  
+  function | function returning an icon source as string, number, or table | function(...) return 136115 end
   
 ## Details 
 
@@ -79,33 +81,54 @@ Here's an example what you can do with combo points:
 function()
   local api = ThreatPlates.API.v1
   
-  local texture_on = { 
+  local texture = { 
     Texture = "interface/minimap/objecticonsatlas", 
-    TexCoords = { 0.0693359375,  0.1318359375, 0.5791015625, 0.6416015625 },
+    TexCoords = { 0.0693359375,  0.1318359375, 0.5791015625, 0.6416015625 }
   }
   
-  api.SetTextureForIcon("ComboPoint.1.On", texture_on)
-  api.SetTextureForIcon("ComboPoint.2.On", texture_on)
-  api.SetTextureForIcon("ComboPoint.3.On", texture_on)
-  api.SetTextureForIcon("ComboPoint.4.On", texture_on)
-  api.SetTextureForIcon("ComboPoint.5.On", texture_on)
-  api.SetTextureForIcon("ComboPoint.6.On", texture_on)
-  api.SetTextureForIcon("ComboPoint.7.On", texture_on)
+  api.SetTextureForIcon("ComboPoint.On", texture)
+  api.SetTextureForIcon("ComboPoint.5.On",  { 
+      Texture = "interface/minimap/objecticonsatlas", 
+      TexCoords = { 0.0009765625,  0.0634765625, 0.5185546875, 0.5810546875 }
+  })
   
   local texture_off = { 
     Texture = "interface/minimap/objecticonsatlas", 
     TexCoords = { 0.0693359375,  0.1318359375, 0.5791015625, 0.6416015625 },
+    Alpha = 0.6
   }
   
+  api.SetTextureForIcon("ComboPoint.Off", texture_off)
   api.SetTextureForIcon("ComboPoint.1.Off", texture_off)
   api.SetTextureForIcon("ComboPoint.2.Off", texture_off)
   api.SetTextureForIcon("ComboPoint.3.Off", texture_off)
   api.SetTextureForIcon("ComboPoint.4.Off", texture_off)
-  api.SetTextureForIcon("ComboPoint.5.Off", texture_off)
-  api.SetTextureForIcon("ComboPoint.6.Off", texture_off)
-  api.SetTextureForIcon("ComboPoint.7.Off", texture_off)
+  api.SetTextureForIcon("ComboPoint.5.Off", { 
+      Texture = "interface/minimap/objecticonsatlas", 
+      TexCoords = { 0.0009765625,  0.0634765625, 0.5185546875, 0.5810546875 }, 
+      Alpha = 0.6
+  })
+  
+  -- Rogue charged combo points
+  api.SetTextureForIcon("ComboPoint.Charged.On",  { 
+      Texture = "interface/minimap/objecticonsatlas", 
+      TexCoords = { 0.0693359375,  0.1318359375, 0.2568359375, 0.3193359375 },
+  })
+  api.SetTextureForIcon("ComboPoint.Charged.Off", { 
+      Texture = "interface/minimap/objecticonsatlas", 
+      TexCoords = { 0.0693359375,  0.1318359375, 0.2568359375, 0.3193359375 },
+      Desaturated = true,
+  })
 end
 ```
+
+The following icon IDs are used to modify textures of the ComboPoint widget:
+- ComboPoint.On - sets the texture for all active combo points
+- ComboPoint.Off - sets the texture for all inactive combo points
+- CombPoint.&lt;NO&gt;.On|Off - sets the texture for combo point <NO>
+- ComboPoint.Charged.On|Off - sets the texture for charged combo points (for Rogues)
+
+The actual color is ignored by the Combo Points widget, but the alpha value is used to make the image transparent. 
 
 
 
