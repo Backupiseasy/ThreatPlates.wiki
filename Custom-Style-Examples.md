@@ -39,4 +39,4 @@ This script will add an aura (in the example its Crippling Poison) to the list o
 
 ### User-Created Custom Styles
 
-- Turn off Headline View in Arenas: GH-609
+- Turn off Headline View in Arenas: [GH-609](https://github.com/Backupiseasy/ThreatPlates/issues/609)
